@@ -1,0 +1,30 @@
+{
+  "version": 2,
+  "name": "chemlab-academy",
+  "builds": [
+    {
+      "src": "frontend/**",
+      "use": "@vercel/static"
+    }
+  ],
+  "routes": [
+    {
+      "src": "/qr-access.html",
+      "dest": "/frontend/qr-access.html"
+    },
+    {
+      "src": "/test-teacher.html",
+      "dest": "/frontend/test-teacher.html"
+    },
+    {
+      "src": "/(.*)",
+      "dest": "/frontend/$1"
+    }
+  ],
+  "rewrites": [
+    {
+      "source": "/(.*)",
+      "destination": "/frontend/index.html"
+    }
+  ]
+}
